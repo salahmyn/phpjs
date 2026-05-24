@@ -9,7 +9,7 @@
     "node": ">= 10"
   },
   "devDependencies": {
-    "async": "2.0.0-rc.3",
+    "async": "2.0.0-rc.4",
     "babel-cli": "6.26.0",
     "babel-core": "6.26.3",
     "babel-eslint": "10.1.0",
@@ -37,8 +37,8 @@
     "globby": "4.0.0",
     "indent-string": "2.1.0",
     "invig": "0.0.22",
-    "js-yaml": "3.6.0",
-    "lodash": "4.17.21",
+    "js-yaml": "3.14.2",
+    "lodash": "4.18.1",
     "mkdirp": "1.0.4",
     "mocha": "5.2.0",
     "npm-run-all": "4.1.5",
